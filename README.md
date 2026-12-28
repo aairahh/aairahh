@@ -14,7 +14,7 @@ I build AI agents and automations. I am a co-founder of Neovra AI, the founder o
 | [CRM API](https://github.com/aairahh/crm-api) | Connects a sales dashboard to the lead data |
 | [AI lead scoring](https://github.com/aairahh/ai-lead-scoring) | College team project, with a simulation of scoring mistakes |
 
-The first four are public demos of a live system built at Neovra AI for a property agency in Pune. On 16 December 2026 its dashboards showed 1,338 workflow runs with no failures and 36 leads scored. [Watch the 38-second demo](https://drive.google.com/file/d/1YcxQ-0dS91QHq7CIGwHlXfsqpVXJwZ1Z/view).
+The first four are public demos of a live system built at Neovra AI for a property agency in Pune. On 16 December 2026 its dashboards showed 1,338 workflow runs with no failures and 36 leads scored. [Watch the live workflows (57 seconds)](https://drive.google.com/file/d/1QkWl4fH8sqKmU0Cq-NaUB4GLeeg2d5Y2/view).
 
 ## Products
 
